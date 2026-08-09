@@ -1,0 +1,18 @@
+# Audio Deepfake Detection
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+models/*.pt
+models/*.pth
+data/
+*.wav
+*.mp3
+*.flac
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
